@@ -1,0 +1,17 @@
+{
+  "name": "pro-personal-operating-system-annual",
+  "displayName": "Conducting an Annual Life Review and Designing Your Personal OS (Tổng kết năm Annual Life Review và thiết kế Hệ điều hành cá nhân)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-personal-operating-system-annual",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Conducting an Annual Life Review and Designing Your Personal OS | Tổng kết năm Annual Life Review và thiết kế Hệ điều hành cá nhân - Hướng dẫn thực hiện tổng kết năm toàn diện trên các",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-personal-operating-system-annual (Tổng kết năm Annual Life Review và thiết kế Hệ điều hành cá nhân) to my current task",
+    "Validate inputs and checklist for pro-personal-operating-system-annual"
+  ]
+}
